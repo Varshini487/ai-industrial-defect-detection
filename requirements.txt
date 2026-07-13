@@ -1,0 +1,8 @@
+streamlit
+numpy
+matplotlib
+Pillow
+tensorflow
+opencv-python
+fastapi
+uvicorn
